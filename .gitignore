@@ -1,4 +1,9 @@
 HELP.md
+node_modules/
+.wrangler/
+.dev.vars*
+.env*
+worker/dist/
 .gradle
 build/
 !gradle/wrapper/gradle-wrapper.jar
